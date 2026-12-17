@@ -1,0 +1,6 @@
+{
+  "name": "LaptopCheck",
+  "description": "Windows laptop hardware diagnostic platform for inspecting used and second-hand laptops before purchase.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
